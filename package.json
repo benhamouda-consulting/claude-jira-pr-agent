@@ -1,0 +1,15 @@
+{
+  "name": "jira-pr-agent",
+  "version": "0.1.0",
+  "description": "Manual pipeline: Jira ticket -> branch -> Claude Code agent -> GitHub PR -> assign reviewer.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "run-ticket": "node src/cli.js",
+    "daemon": "node src/daemon.js",
+    "reviewer": "node src/reviewer-daemon.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

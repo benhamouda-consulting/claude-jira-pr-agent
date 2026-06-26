@@ -1,0 +1,44 @@
+{
+  "jira": {
+    "baseUrl": "https://your-company.atlassian.net",
+    "projectKey": "PROJ",
+    "triggerStatus": "ready for development",
+    "assignee": "bot@your-company.com",
+    "jql": "",
+    "afterPrStatus": "In Review"
+  },
+  "github": {
+    "author": "your-bot-github-username",
+    "reviewer": "your-reviewer-github-username"
+  },
+  "repo": {
+    "owner": "your-org",
+    "name": "your-repo",
+    "path": "D:\\path\\to\\your-repo-dev-clone",
+    "defaultBranch": "main",
+    "baseBranch": "development"
+  },
+  "agent": {
+    "claudeBin": "claude",
+    "model": "opus",
+    "timeoutMinutes": 45,
+    "maxPasses": 3
+  },
+  "poll": {
+    "intervalSeconds": 180,
+    "maxAttemptsPerTicket": 2
+  },
+  "reviewer": {
+    "account": "your-reviewer-github-username",
+    "reviewClonePath": "D:\\path\\to\\your-repo-review-clone",
+    "pollSeconds": 200,
+    "maxRounds": 4,
+    "maxFiles": 80,
+    "model": "opus"
+  },
+  "notify": {
+    "enabled": false,
+    "provider": "telegram",
+    "events": ["pr_created", "review_posted"]
+  }
+}

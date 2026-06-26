@@ -1,0 +1,14 @@
+node_modules/
+.env
+config.json
+workspace/
+missions.jsonl
+pr-state.json
+reviewer-state.json
+reviewer.log
+agent-config/
+attachments/
+*.log
+
+# generated launchers (machine-specific paths; recreated by register-autostart.ps1)
+*.vbs
